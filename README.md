@@ -8,7 +8,7 @@
 
 [![老特拉福德球场渲染全景，点击查看项目](https://raw.githubusercontent.com/Moral154/old-trafford-walkthrough/main/Stadium-4K.jpg)](https://github.com/Moral154/old-trafford-walkthrough)
 
-**[↓ 下载 4K 成片 · MP4](https://github.com/Moral154/old-trafford-walkthrough/releases/download/v1.0.0/Old-Trafford-Douyin-4K60.mp4)**　 ·　 **[↓ 下载 Blender 工程 · ZIP](https://github.com/Moral154/old-trafford-walkthrough/releases/download/v1.0.0/Old-Trafford-Douyin-Project.zip)**　 ·　 [项目源码与制作说明 ↗](https://github.com/Moral154/old-trafford-walkthrough#readme)
+**[↓ 下载 4K 成片](https://github.com/Moral154/old-trafford-walkthrough/releases/download/v1.0.0/Old-Trafford-Douyin-4K60.mp4)**　·　**[↓ 下载 Blender 工程](https://github.com/Moral154/old-trafford-walkthrough/releases/download/v1.0.0/Old-Trafford-Douyin-Project.zip)**　·　[源码与说明 ↗](https://github.com/Moral154/old-trafford-walkthrough#readme)
 
 如果整座老特拉福德只剩下你的脚步声，会是什么感觉？
 
